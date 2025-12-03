@@ -1,0 +1,15 @@
+langchain
+langchain-community
+langchain-core
+
+openai
+tiktoken
+
+chromadb
+sentence-transformers
+faiss-cpu
+
+pypdf
+python-docx
+
+numpy
